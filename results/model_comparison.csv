@@ -1,0 +1,4 @@
+Model,Mean RMSE
+Linear Regression,0.15273948560391992
+Ridge Regression,0.1471202068490824
+Decision Tree Regressor,0.19217184627693573
